@@ -1,0 +1,220 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Sums of two S-invertible elements and the additive closure problem of Bennis, Bouziri, Kumar and Singh},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Commutative rings; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Sums of two $S$-invertible elements and the additive\\
+closure problem of Bennis, Bouziri, Kumar and Singh}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{22 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer Problem~2.9 of Bennis, Bouziri, Kumar and Singh
+(arXiv:2603.18890v1, p.~8) by testing sums of two $S$-invertible elements.
+For any multiplicative submonoid $S$ of a commutative ring with identity,
+the $S$-von Neumann regular elements form a subring exactly when all
+such sums are $S$-von Neumann regular. Every fixed positive even number of summands gives
+the same test. For the restricted sums of Theorem~2.16 in the same paper,
+the remaining test involves a multiplier annihilated by $2$.
+\end{abstract}
+
+\section{The question}
+Let $R$ be a commutative ring with identity and let $S$ be a multiplicative
+submonoid of $R$. Following \cite[Definition~2.1, pp.~2--3]{bbks},
+write $S$-vnr$(R)$ for the set of $S$-von Neumann regular elements.
+Bennis, Bouziri, Kumar and Singh pose the following problem
+\cite[Problem~2.9, p.~8]{bbks}.
+\begin{quote}
+\textquotedblleft When is $S$-vnr$(R)$ closed under addition? In other words, when is it a
+subring of $R$?\textquotedblright
+\end{quote}
+It suffices to test pairs of $S$-invertible elements.
+For $S=\{1\}$ this answers the question of Anderson and Badawi
+\cite[p.~1022]{ab}, who give a four-unit test when $2$ is a unit
+\cite[Theorem~2.11, p.~1023]{ab}.
+Ghanavati, Namdari and Soltanpour \cite[Theorem~3.4, p.~6]{gns}
+give a two-unit test for the ring $C_c(X)$ of continuous real-valued
+functions on a space $X$ whose images are countable. Their proof uses the fact that every
+element of that ring is a sum of two units.
+
+Bennis et al.\ \cite[Proposition~2.15 and Theorem~2.16, pp.~9--10]{bbks}
+give a four-summand test when $2$ is $S$-invertible. We complete each
+summand to one $S$-invertible element, using their sum only where
+both original summands contribute.
+
+\section{The pair criterion}
+\begin{theorem}\label{thm:main}
+Let $R$ be a commutative ring with identity and $S\subseteq R$ a set
+containing $1$ and closed under multiplication. Put
+\[
+ U=\{u\in R:uw\in S\text{ for some }w\in R\},\qquad
+ V=\{a\in R:sa=a^2x\text{ for some }s\in S,\ x\in R\}.
+\]
+Then the $S$-von Neumann regular elements $V$ are closed under addition
+if and only if they form a subring of $R$ containing $1$. Both conditions
+are equivalent to $u+v\in V$ for all $u,v$ in the set $U$ of $S$-invertible elements.
+\end{theorem}
+\begin{proof}
+Both $0$ and $1$ satisfy the defining equation of $V$ with $s=1$.
+Negating $a$ replaces $x$ by $-x$, and multiplying two witness
+equations gives one for the product. Thus additive closure suffices for the subring property. Also $uw\in S$ gives $(uw)u=u^2w$, so $U\subseteq V$
+and closure implies the pair test.
+
+Assume the pair test. Take $a,b\in V$ with $sa=a^2x$ and
+$tb=b^2y$, where $s,t\in S$ and $x,y\in R$. Put $d=st$, $p=tx$,
+$q=sy$. Then $da=a^2p$ and $db=b^2q$. Setting $e=ap$ and $f=bq$ gives
+\[
+ ea=da,\quad e^2=de,\qquad fb=db,\quad f^2=df.
+\]
+We use the completion of Bennis et al.\ \cite[proof of Theorem~2.7,
+p.~7]{bbks} with the same multiplier $d$ for both elements. Its ordinary
+form appears in \cite[proof of Theorem~2.2, p.~1020]{ab}. Put
+\[
+ u=a+d-e,\qquad v=b+d-f.
+\]
+Since $d-e$ annihilates both $a$ and $e$, expansion gives
+\[
+ u(ep+d-e)=e^2+(d-e)^2=d^2.
+\]
+Likewise $v(fq+d-f)=d^2$. Thus $u,v\in U$, so there are $r\in S$
+and $k\in R$ with $r(u+v)=(u+v)^2k$.
+
+To recover $X=a+b$, expand
+$d^2=(e+(d-e))(f+(d-f))$. The term $(d-e)(d-f)$ kills $X$.
+The other three terms
+\[
+ P=e(d-f),\qquad Q=(d-e)f,\qquad T=ef
+\]
+therefore give $(P+Q+T)X=d^2X$. Further, $P$ kills $b$, $Q$ kills
+$a$, and $T$ kills both $d-e$ and $d-f$. Since $P(d-e)=Q(d-f)=0$, we have
+\[
+ PX=Pu,\qquad QX=Qv,\qquad TX=T(u+v). \tag{1}
+\]
+For any $E,A,B$, the identity $EA=EB$ implies
+$EA^2=EB^2$ after multiplication by $A+B$. Applying this to (1),
+we obtain, for instance,
+$X^2P(ep+d-e)=Pu^2(ep+d-e)=d^2Pu=d^2PX$.
+Using the two products and the equation for $u+v$ in this way yields
+\[
+ X^2P(ep+d-e)=d^2PX,\quad
+ X^2Q(fq+d-f)=d^2QX,\quad
+ X^2Tk=rTX. \tag{2}
+\]
+Multiply the first two equations in (2) by $r$ and the third by $d^2$,
+then add. The result is
+\[
+ d^4rX=d^2r(P+Q+T)X
+      =X^2\bigl(r(P(ep+d-e)+Q(fq+d-f))+d^2Tk\bigr).
+\]
+Since $d^4r\in S$, this proves $X\in V$ even if $S$ contains zero divisors.
+\end{proof}
+
+\section{How many summands?}
+
+The four-summand condition in \cite[Theorem~2.16(2), p.~10]{bbks}
+is one instance of a parity distinction. Repetitions are allowed.
+
+\begin{corollary}\label{cor:even}
+Let $R$ be a commutative ring with identity and $S$ a multiplicative
+submonoid. For each fixed even integer $n\ge 2$, the $S$-von Neumann
+regular elements form a subring if and only if every sum of $n$
+$S$-invertible elements is $S$-von Neumann regular.
+No positive odd integer gives such a criterion for all $R,S$.
+\end{corollary}
+\begin{proof}
+Closure suffices since every $S$-invertible element is $S$-von Neumann
+regular. Conversely, append $(n-2)/2$ copies of the pair $1,-1$ to
+any two $S$-invertible elements and apply Theorem~\ref{thm:main}.
+
+For every odd length take $R=\mathbb Z/4\mathbb Z$ and $S=\{1\}$.
+All units are odd, so any odd number of them sums to a unit.
+Yet $1+1=2$ is nonzero with square zero and hence is not von Neumann regular.
+\end{proof}
+
+\section{The restricted sums}
+
+The restricted test of \cite[Theorem~2.16(3), p.~10]{bbks} extends
+\cite[Theorem~2.11(3), p.~1023]{ab}. It detects twice each pair sum.
+The next result identifies exactly what remains to be tested.
+
+\begin{proposition}\label{prop:rest}
+Let $R$ be a commutative ring with identity and $S$ a multiplicative
+submonoid of $R$. Let $U,V$ be the sets of $S$-invertible and
+$S$-von Neumann regular elements of $R$, respectively. Assume
+\[
+ u(s+k)+v(t+m)\in V\qquad
+ (u,v,k,m\in U,\ s,t\in S,\ k^2,m^2\in S). \tag{3}
+\]
+Then there exist $h\in S$ and $x\in R$ with $2h=4x$.
+For any such choice put $c=h-2x$. Then $2c=0$, and $V$ is a subring
+if and only if $c(u+v)\in V$ for every $u,v\in U$.
+\end{proposition}
+\begin{proof}
+Taking $s=t=k=1$ and $m=-1$ in (3) gives $2u\in V$, in particular
+$2\in V$. This gives $2h=4x$. We have $c^2=hc$ since $2c=0$, so
+$c\in V$ and the extra condition is necessary.
+
+Conversely, fix $u,v\in U$ and write $X=u+v$. Taking
+$s=t=k=m=1$ in (3) gives $2X\in V$. By the extra condition $cX\in V$
+as well. Choose $r,t'\in S$ and $b,z\in R$ such that
+\[
+ r(2X)=4X^2 b,\qquad t'cX=c^2X^2 z.
+\]
+Multiply the equations by $t'x$ and $r$, respectively, and add.
+Since $2x+c=h$, this gives
+\[
+ rt'hX=X^2(4t'xb+rc^2z).
+\]
+Thus $X\in V$, as required by Theorem~\ref{thm:main}.
+\end{proof}
+
+When $2$ is $S$-invertible, choose $h=2x\in S$ to get $c=0$.
+In general (3) alone can hold while closure fails. Take
+$R=\mathbb F_2[T,T^{-1}]$ and $S=\{1\}$. In this domain
+$k^2=1$ implies $(k-1)^2=0$, hence $k=1$. The same holds for $m$,
+so every expression in (3) vanishes. But the units $1,T$ have
+nonzero sum $1+T$, which maps to zero under evaluation at $T=1$ and
+hence is not a unit. In a domain every nonzero von Neumann regular
+element is a unit, by cancellation. Thus $1+T$ fails the pair test.
+
+\paragraph{Formal statements.}
+The file \href{https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/ArithUnits/SVonNeumannRegular.lean}{\texttt{SVonNeumannRegular.lean}} formalizes the two equivalences of Theorem~\ref{thm:main}.
+The pair test characterizes additive closure in \texttt{svnr\_add\_iff\_sunit\_pair}
+and the subring property in \texttt{svnr\_subring\_iff\_sunit\_pair}.
+Corollary~\ref{cor:even}, Proposition~\ref{prop:rest} and the examples have written proofs.
+
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{ab} D.~F. Anderson and A.~Badawi,
+\emph{Von Neumann Regular and Related Elements in Commutative Rings},
+Algebra Colloquium \textbf{19} (Spec.~1) (2012), 1017--1040.
+\href{https://doi.org/10.1142/S1005386712000831}{doi:10.1142/S1005386712000831}.
+\bibitem{bbks} D.~Bennis, A.~Bouziri, S.~D.~Kumar and T.~Singh,
+\emph{On the $S$-version of some special elements in commutative rings},
+19 March 2026. \href{https://arxiv.org/abs/2603.18890v1}{arXiv:2603.18890v1}.
+\bibitem{gns} N.~Ghanavati, M.~Namdari and S.~Soltanpour,
+\emph{Algebraic Properties of $C_c(X)$}, Journal of Mathematical Extension
+\textbf{17} (2023), no.~11, paper~4, 1--27.
+\href{https://doi.org/10.30495/JME.2023.2968}{doi:10.30495/JME.2023.2968}.
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

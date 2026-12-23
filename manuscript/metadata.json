@@ -1,0 +1,23 @@
+{
+  "id": "bennis-etal-2026-problem-2-9",
+  "revision": 1,
+  "problem_ids": [
+    "bennis-etal-2026-problem-2-9"
+  ],
+  "topic": "the additive-closure criterion for S-von Neumann regular elements",
+  "title": "Sums of two S-invertible elements and the additive closure problem of Bennis, Bouziri, Kumar and Singh",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We answer Problem 2.9 of Bennis, Bouziri, Kumar and Singh (arXiv:2603.18890v1, p. 8) by testing sums of two S-invertible elements. For any multiplicative submonoid S of a commutative ring with identity, the S-von Neumann regular elements form a subring exactly when all such sums are S-von Neumann regular. Every fixed positive even number of summands gives the same test. For the restricted sums of Theorem 2.16 in the same paper, the remaining test involves a multiplier annihilated by 2.",
+  "summary": "Testing sums of any fixed positive even number of S-invertible elements characterizes additive closure of the S-von Neumann regular elements. No odd length suffices in general. A complementary test handles the restricted sums in Theorem 2.16 of Bennis, Bouziri, Kumar and Singh.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/cc2b9d7054213d280c967d4c387cc952d62b2318/D5/S3/ArithUnits/SVonNeumannRegular.lean"
+}

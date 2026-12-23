@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Sums of two S-invertible elements and the additive closure problem of Bennis, Bouziri, Kumar and Singh"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-23"
+version: "1"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/bennis-etal-2026-problem-2-9?version=1"
+license: "CC-BY-4.0"
