@@ -5,13 +5,15 @@
 We answer Problem 2.9 of Bennis, Bouziri, Kumar and Singh (arXiv:2603.18890v1, p. 8) by testing sums of two S-invertible elements. For any multiplicative submonoid S of a commutative ring with identity, the S-von Neumann regular elements form a subring exactly when all such sums are S-von Neumann regular. Every fixed positive even number of summands gives the same test. For the restricted sums of Theorem 2.16 in the same paper, the remaining test involves a multiplier annihilated by 2.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25578114](https://doi.org/10.5281/zenodo.25578114)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25578113](https://doi.org/10.5281/zenodo.25578113)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [bennis-etal-2026-problem-2-9](https://mathesis-omega-research.apps.chrono-ai.fun/papers/bennis-etal-2026-problem-2-9?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Sums of two S-invertible elements and the additive closure problem of Bennis, Bouziri, Kumar and Singh. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/bennis-etal-2026-problem-2-9?version=1
+Haobo Ma, Wenlin Zhang (2026). Sums of two S-invertible elements and the additive closure problem of Bennis, Bouziri, Kumar and Singh. Mathesis, version 1. https://doi.org/10.5281/zenodo.25578114
 
 ## Statement progress
 
